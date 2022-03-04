@@ -1,2 +1,1 @@
 Welcome to the Shortest-Path-and-Minimum-Cost-Spanning-Tree-Finder-Of-Given-City-Graph wiki!
-[User](https://github.com/sinemKocoglu/Shortest-Path-and-Minimum-Cost-Spanning-Tree-Finder-Of-Given-City-Graph/wiki/User-Info)
